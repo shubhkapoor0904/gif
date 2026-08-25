@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&display=swap"
+    rel="stylesheet"
+  >
+
+  <style>
+    html, body {
+      margin: 0;
+      width: 500px;
+      height: 120px;
+      background: transparent;
+      overflow: hidden;
+    }
+
+    body {
+      display: flex;
+      align-items: center;
+      padding-left: 24px;
+      box-sizing: border-box;
+    }
+
+    .signature {
+      display: flex;
+      align-items: baseline;
+      height: 60px;
+
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 52px;
+      font-weight: 500;
+      line-height: 1;
+
+      color: #4F7CFF;
+      white-space: nowrap;
+    }
+
+    .left {
+      display: inline-block;
+    }
+
+    .name {
+      display: inline-block;
+      width: 0;
+      overflow: hidden;
+      white-space: nowrap;
+    }
+
+    .right {
+      display: inline-block;
+    }
+
+    .slash {
+      display: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="signature">
+    <span class="left">&lt;</span>
+    <span class="name">shubhkapoor</span>
+    <span class="slash">/</span>
+    <span class="right">&gt;</span>
+  </div>
+
+</body>
+</html>
